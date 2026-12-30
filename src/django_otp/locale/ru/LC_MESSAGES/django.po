@@ -1,0 +1,164 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: django-otp master\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 15:09-0600\n"
+"PO-Revision-Date: 2023-04-01 14:26-0500\n"
+"Last-Translator: Pavel Goltsev <p.goltsev@gmail.com>\n"
+"Language-Team: Russian\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/django_otp/forms.py:64
+msgid "Please enter your OTP token."
+msgstr "Пожалуйста, введите ваш токен OTP."
+
+#: src/django_otp/forms.py:65
+#, python-brace-format
+msgid "Error generating challenge: {0}"
+msgstr "Не удалось сгенерировать вызов: {0}"
+
+#: src/django_otp/forms.py:66
+msgid "The selected OTP device is not interactive"
+msgstr "Выбранное устройство OTP не является интерактивным"
+
+#: src/django_otp/forms.py:67
+#, python-brace-format
+msgid "OTP Challenge: {0}"
+msgstr "Вызов OTP: {0}"
+
+#: src/django_otp/forms.py:69
+msgid "Invalid token. Please make sure you have entered it correctly."
+msgstr "Неверный токен. Пожалуйста, убедитесь, что вы ввели его правильно."
+
+#: src/django_otp/forms.py:72
+#, python-format
+msgid "Verification temporarily disabled because of %(failure_count)d failed attempt, please try again soon."
+msgid_plural "Verification temporarily disabled because of %(failure_count)d failed attempts, please try again soon."
+msgstr[0] "1Проверка временно отключена из-за неудачной %(failure_count)d попытки, пожалуйста попробуйте позже."
+msgstr[1] "2Проверка временно отключена из-за неудачных %(failure_count)d попыток, пожалуйста попробуйте позже."
+
+#: src/django_otp/forms.py:77
+msgid "Verification of the token is currently disabled"
+msgstr "Проверка токена в настоящее время отключена"
+
+#: src/django_otp/forms.py:79
+msgid "Please select a device."
+msgstr "Выберите устройство."
+
+#: src/django_otp/models.py:88
+msgid "The user that this device belongs to."
+msgstr "Пользователь, которому принадлежит устройство."
+
+#: src/django_otp/models.py:90
+msgid "user"
+msgstr "пользователь"
+
+#: src/django_otp/models.py:95
+msgid "The human-readable name of this device."
+msgstr "Имя этого устройства."
+
+#: src/django_otp/models.py:96
+msgid "name"
+msgstr "имя"
+
+#: src/django_otp/models.py:101
+msgid "Is this device ready for use?"
+msgstr "Готово ли устройство к использованию?"
+
+#: src/django_otp/models.py:102
+msgid "confirmed"
+msgstr "подтверждено"
+
+#: src/django_otp/models.py:500
+msgid "A timestamp of the last failed verification attempt. Null if last attempt succeeded."
+msgstr "Отметка времени последней неудачной попытки проверки. Ноль, если последняя попытка удалась."
+
+#: src/django_otp/models.py:503
+msgid "throttling failure timestamp"
+msgstr "время сбоя ограничения"
+
+#: src/django_otp/models.py:507
+msgid "Number of successive failed attempts."
+msgstr "Количество последовательных неудачных попыток."
+
+#: src/django_otp/models.py:508
+msgid "throttling failure count"
+msgstr "количество неудачных попыток"
+
+#: src/django_otp/models.py:630
+msgid "The date and time when this device was initially created in the system."
+msgstr "Дата и время первоначального создания этого устройства в системе."
+
+#: src/django_otp/models.py:632
+msgid "created at"
+msgstr "создано"
+
+#: src/django_otp/models.py:638
+#, fuzzy
+#| msgid "The human-readable name of this device."
+msgid "The most recent date and time this device was used."
+msgstr "Последняя дата и время использования этого устройства."
+
+#: src/django_otp/models.py:639
+msgid "last used at"
+msgstr "последнее использование"
+
+#: src/django_otp/plugins/otp_email/models.py:75
+#, python-format
+msgid "Token generation cooldown period has not expired yet. Next generation allowed %s."
+msgstr "Период охлаждения генерации токена ещё не истёк. Следующая генерация разрешена %s."
+
+#: src/django_otp/plugins/otp_email/models.py:81
+msgid "Token generation is not allowed at this time"
+msgstr "Генерация токена сейчас не разрешена"
+
+#: src/django_otp/plugins/otp_email/models.py:108
+msgid "sent by email"
+msgstr "отправлено по email"
+
+#: src/django_otp/templates/otp/admin111/login.html:26
+msgid "Please correct the error below."
+msgstr "Пожалуйста, исправьте ошибку ниже."
+
+#: src/django_otp/templates/otp/admin111/login.html:26
+msgid "Please correct the errors below."
+msgstr "Пожалуйста, исправьте ошибки ниже."
+
+#: src/django_otp/templates/otp/admin111/login.html:42
+#, python-format
+msgid "You are authenticated as %(username)s, but are not authorized to access this page. Would you like to login to a different account?"
+msgstr "Вы аутентифицированы как %(username)s, но не авторизованы для доступа к этой странице. Хотите войти в другую учетную запись?"
+
+#: src/django_otp/templates/otp/admin111/login.html:62
+msgid "OTP Device:"
+msgstr "Устройство OTP:"
+
+#: src/django_otp/templates/otp/admin111/login.html:66
+msgid "OTP Token:"
+msgstr "Токен OTP:"
+
+#: src/django_otp/templates/otp/admin111/login.html:72
+msgid "Forgotten your password or username?"
+msgstr "Забыли свой пароль или имя пользователя?"
+
+#: src/django_otp/templates/otp/admin111/login.html:76
+msgid "Log in"
+msgstr "Войти"
+
+#: src/django_otp/templates/otp/admin111/login.html:76
+msgid "Continue"
+msgstr "Продолжить"
+
+#: src/django_otp/templates/otp/admin111/login.html:78
+msgid "Get OTP Challenge"
+msgstr "Получить одноразовый пароль"

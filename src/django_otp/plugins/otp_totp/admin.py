@@ -6,11 +6,11 @@ from django.http import HttpResponse
 from django.template.response import TemplateResponse
 from django.urls import path, reverse
 from django.utils.html import format_html
+from django.utils.translation import gettext_lazy as _
 
 from django_otp.admin import user_model_search_fields
 from django_otp.conf import settings
 from django_otp.qr import write_qrcode_image
-
 from .models import TOTPDevice
 
 
@@ -46,31 +46,31 @@ class TOTPDeviceAdmin(admin.ModelAdmin):
             configuration_fields = ['key', 'step', 't0', 'digits', 'tolerance']
         fieldsets = [
             (
-                'Identity',
+                _('Identity'),
                 {
                     'fields': ['user', 'name', 'confirmed'],
                 },
             ),
             (
-                'Timestamps',
+                _('Timestamps'),
                 {
                     'fields': ['created_at', 'last_used_at'],
                 },
             ),
             (
-                'Configuration',
+                _('Configuration'),
                 {
                     'fields': configuration_fields,
                 },
             ),
             (
-                'State',
+                _('State'),
                 {
                     'fields': ['drift'],
                 },
             ),
             (
-                'Throttling',
+                _('Throttling'),
                 {
                     'fields': [
                         'throttling_failure_timestamp',
@@ -113,11 +113,13 @@ class TOTPDeviceAdmin(admin.ModelAdmin):
     def qrcode_link(self, device):
         try:
             href = reverse('admin:otp_totp_totpdevice_config', kwargs={'pk': device.pk})
-            link = format_html('<a href="{}">qrcode</a>', href)
+            text = _('QR Code')
+            link = format_html('<a href="{}">' + text + '</a>', href)
         except Exception:
             link = ''
 
         return link
+
 
     #
     # Custom views
